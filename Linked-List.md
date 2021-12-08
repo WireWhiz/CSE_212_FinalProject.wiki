@@ -6,4 +6,27 @@ Most linked lists will allow you to push and pop their last element, as well as 
 <br>
 Linked lists are most useful when you only ever iterate through it in order, but you have to edit it very often. Data that you need to sort often is often best stored in linked lists, as instead of moving large classes around you can just change pointers.<br>
 <br>
-There are two forms of linked lists, singly-linked, and doubly-linked. Singly-linked lists have nodes that only store a reference to the next node in the sequence, whereas doubly-linked lists have nodes that store an additional reference to the previous node, allowing you to iterate backwards as well as forwards.
+There are two forms of linked lists, singly-linked, and doubly-linked. Singly-linked lists have nodes that only store a reference to the next node in the sequence, whereas doubly-linked lists have nodes that store an additional reference to the previous node, allowing you to iterate backward as well as forward.<br>
+<br>
+## Example
+```
+# Linked lists are great for when you need to add an arbitrary amount of things to a list
+# and you don't know the length. As memory is allocated when needed instead of beforehand.
+
+# This function records every char that's after a pound.
+find_after_pound(string)
+    output <- linked_list()
+
+    last_was_pound <- False
+    FOR c IN string
+        IF last_was_pound
+            output.push_back(c)
+            last_was_pound <- False
+        ELSE c = '#'
+            last_was_pound <- True
+
+    return output
+END
+```
+## Practice Problems
+.1 
