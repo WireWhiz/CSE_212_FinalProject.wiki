@@ -28,5 +28,3 @@ find_after_pound(string)
     return output
 END
 ```
-## Practice Problems
-.1 
